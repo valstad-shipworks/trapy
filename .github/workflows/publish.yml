@@ -29,6 +29,9 @@ on:
 permissions:
   contents: read
 
+env:
+  RUSTFLAGS: --cfg tracing_unstable
+
 jobs:
   build-wheels:
     strategy:
